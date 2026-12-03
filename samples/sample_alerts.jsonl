@@ -1,0 +1,4 @@
+{"timestamp": "2026-12-03T08:10:00Z", "host": "WIN-SRV-01", "source": "Security", "event_id": 4625, "user": "admin", "src_ip": "185.220.101.4", "message": "Failed password logon attempt #12 for user admin"}
+{"timestamp": "2026-12-03T08:12:15Z", "host": "WS-FIN-04", "source": "Sysmon", "event_id": 1, "user": "jdoe", "message": "powershell.exe -NoP -NonI -EncodedCommand SQBFAFgA"}
+{"timestamp": "2026-12-03T08:15:30Z", "host": "LNX-APP-02", "source": "auth", "event_id": 100, "user": "deploy", "src_ip": "10.0.4.19", "message": "sudo: pam_unix(sudo:auth): user deploy executed /bin/bash"}
+{"timestamp": "2026-12-03T08:18:00Z", "host": "WS-FIN-04", "source": "Firewall", "event_id": 5156, "src_ip": "10.0.2.44", "dst_ip": "45.83.22.11", "bytes_out": 85000000, "message": "Large outbound transfer to external host"}

@@ -1,0 +1,8 @@
+[project]
+name = "soc-alert-triage-agent"
+version = "1.0.0"
+description = "Local-first SOC L2 alert triage & MITRE ATT&CK correlation agent with Ollama and offline support."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "MOHD MUFFASIL", email = "90241859+Im044@users.noreply.github.com" }]
